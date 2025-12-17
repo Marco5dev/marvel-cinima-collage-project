@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Marvel Cinema</title>
+    <link href="../assets/css/daisyui.css" rel="stylesheet" type="text/css" />
+    <script src="../lib/js/daisyui.js"></script>
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="icon" href="../assets/imgs/favicon.png" type="image/png">
+</head>
+<body class="min-h-screen bg-base-200">
+    <!-- Navbar -->
+    <nav class="navbar bg-base-100 shadow-lg">
+        <div class="flex-1">
+            <a href="../index.html" class="btn btn-ghost text-xl text-primary">Marvel Studios</a>
+        </div>
+    </nav>
+
+    <!-- Progress Steps -->
+    <div class="container mx-auto px-4 py-6">
+        <ul class="steps steps-horizontal w-full">
+            <li class="step step-primary">Movie</li>
+            <li class="step step-primary">Seats</li>
+            <li class="step step-primary">Cafeteria</li>
+            <li class="step step-primary">Payment</li>
+        </ul>
+    </div>
+
+    <!-- Payment Section (shown initially) -->
+    <main class="container mx-auto px-4 pb-8" id="payment-section">
+        <div class="max-w-2xl mx-auto">
+            <!-- Order Summary -->
+            <div class="card shadow-xl mb-6">
+                <div class="card-body">
+                    <h2 class="card-title text-primary">📋 Order Summary</h2>
+                    <div class="divider"></div>
+                    
+                    <div class="space-y-2">
+                        <div class="flex justify-between">
+                            <span>Movie:</span>
+                            <span class="font-bold text-primary" id="summary-movie">-</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Seats:</span>
+                            <span class="font-bold" id="summary-seats">-</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Tickets Cost:</span>
+                            <span id="summary-tickets">$0</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Cafeteria:</span>
+                            <span id="summary-cafeteria">$0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="divider"></div>
+                    <div class="flex justify-between text-2xl">
+                        <span class="font-bold">Total:</span>
+                        <span class="font-bold text-primary" id="summary-total">$0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Payment Methods -->
+            <div class="card shadow-xl">
+                <div class="card-body">
+                    <h2 class="card-title text-primary">💳 Select Payment Method</h2>
+                    <div class="divider"></div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <!-- Visa -->
+                        <div class="payment-option card cursor-pointer p-6 text-center" onclick="selectPayment('visa')">
+                            <span class="text-5xl">💳</span>
+                            <p class="font-bold mt-2">Visa</p>
+                        </div>
+                        
+                        <!-- InstaPay -->
+                        <div class="payment-option card cursor-pointer p-6 text-center" onclick="selectPayment('instapay')">
+                            <span class="text-5xl">📱</span>
+                            <p class="font-bold mt-2">InstaPay</p>
+                        </div>
+                        
+                        <!-- Cash -->
+                        <div class="payment-option card cursor-pointer p-6 text-center" onclick="selectPayment('cash')">
+                            <span class="text-5xl">💵</span>
+                            <p class="font-bold mt-2">Cash</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6">
+                        <button class="btn btn-primary btn-lg w-full" id="confirm-btn" onclick="confirmPayment()" disabled>
+                            ✓ Confirm Payment
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Ticket Section (hidden initially) -->
+    <section class="container mx-auto px-4 pb-8 hidden" id="ticket-section">
+        <div class="max-w-lg mx-auto">
+            <div class="text-center mb-6">
+                <span class="text-6xl">🎉</span>
+                <h1 class="text-3xl font-bold text-primary mt-4">Payment Successful!</h1>
+                <p class="opacity-70">Thank you for your purchase</p>
+            </div>
+            
+            <!-- Ticket -->
+            <div class="ticket rounded-xl p-8 mx-8">
+                <div class="text-center">
+                    <p class="text-sm opacity-70">MARVEL CINEMA 2026</p>
+                    <h2 class="text-2xl font-bold text-primary mt-2" id="ticket-movie">-</h2>
+                    
+                    <div class="divider border-dashed"></div>
+                    
+                    <div class="grid grid-cols-2 gap-4 text-left">
+                        <div>
+                            <p class="text-xs opacity-70">SEATS</p>
+                            <p class="font-bold" id="ticket-seats">-</p>
+                        </div>
+                        <div>
+                            <p class="text-xs opacity-70">DATE</p>
+                            <p class="font-bold" id="ticket-date">-</p>
+                        </div>
+                        <div>
+                            <p class="text-xs opacity-70">PAYMENT</p>
+                            <p class="font-bold" id="ticket-payment">-</p>
+                        </div>
+                        <div>
+                            <p class="text-xs opacity-70">TOTAL</p>
+                            <p class="font-bold text-primary" id="ticket-total">-</p>
+                        </div>
+                    </div>
+                    
+                    <div class="divider border-dashed"></div>
+                    
+                    <div>
+                        <p class="text-xs opacity-70">TICKET NUMBER</p>
+                        <p class="text-3xl font-bold text-primary tracking-wider" id="ticket-number">-</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-8">
+                <a href="../index.html" class="btn btn-primary btn-lg">
+                    🎬 Book Another Movie
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="../lib/js/payment.js"></script>
+</body>
+</html>

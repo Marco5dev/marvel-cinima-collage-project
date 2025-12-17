@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria - Marvel Cinema</title>
+    <link href="../assets/css/daisyui.css" rel="stylesheet" type="text/css" />
+    <script src="../lib/js/daisyui.js"></script>
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="icon" href="../assets/imgs/favicon.png" type="image/png">
+</head>
+<body class="min-h-screen bg-base-200">
+    <!-- Navbar -->
+    <nav class="navbar bg-base-100 shadow-lg">
+        <div class="flex-1">
+            <a href="../index.html" class="btn btn-ghost text-xl text-primary">Marvel Studios</a>
+        </div>
+        <div class="flex-none">
+            <a href="seats.html" class="btn btn-outline btn-primary btn-sm button-text-color">← Back to Seats</a>
+        </div>
+    </nav>
+
+    <!-- Progress Steps -->
+    <div class="container mx-auto px-4 py-6">
+        <ul class="steps steps-horizontal w-full">
+            <li class="step step-primary">Movie</li>
+            <li class="step step-primary">Seats</li>
+            <li class="step step-primary">Cafeteria</li>
+            <li class="step">Payment</li>
+        </ul>
+    </div>
+
+    <!-- Header -->
+    <section class="container mx-auto px-4">
+        <div class="text-center py-6">
+            <h1 class="text-4xl font-bold text-primary">🍿 Cafeteria</h1>
+            <p class="opacity-70 mt-2">Grab some snacks for your movie!</p>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <main class="container mx-auto px-4 pb-8">
+        <!-- Popcorn Section -->
+        <h2 class="text-2xl font-bold mb-4 text-primary">🍿 Popcorn</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+            <div class="card food-card shadow-lg" data-item="popcorn-small" data-price="5">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Small Popcorn</h3>
+                            <p class="text-primary font-bold">$5</p>
+                        </div>
+                        <span class="text-4xl">🍿</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('popcorn-small', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-popcorn-small">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('popcorn-small', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card food-card shadow-lg" data-item="popcorn-medium" data-price="7">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Medium Popcorn</h3>
+                            <p class="text-primary font-bold">$7</p>
+                        </div>
+                        <span class="text-5xl">🍿</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('popcorn-medium', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-popcorn-medium">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('popcorn-medium', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card food-card shadow-lg" data-item="popcorn-large" data-price="10">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Large Popcorn</h3>
+                            <p class="text-primary font-bold">$10</p>
+                        </div>
+                        <span class="text-6xl">🍿</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('popcorn-large', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-popcorn-large">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('popcorn-large', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Drinks Section -->
+        <h2 class="text-2xl font-bold mb-4 text-primary">🥤 Drinks</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+            <div class="card food-card shadow-lg" data-item="cola" data-price="4">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Cola</h3>
+                            <p class="text-primary font-bold">$4</p>
+                        </div>
+                        <span class="text-4xl">🥤</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('cola', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-cola">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('cola', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card food-card shadow-lg" data-item="sprite" data-price="4">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Sprite</h3>
+                            <p class="text-primary font-bold">$4</p>
+                        </div>
+                        <span class="text-4xl">🧊</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('sprite', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-sprite">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('sprite', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card food-card shadow-lg" data-item="water" data-price="2">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Water</h3>
+                            <p class="text-primary font-bold">$2</p>
+                        </div>
+                        <span class="text-4xl">💧</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('water', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-water">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('water', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card food-card shadow-lg" data-item="juice" data-price="5">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Orange Juice</h3>
+                            <p class="text-primary font-bold">$5</p>
+                        </div>
+                        <span class="text-4xl">🧃</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('juice', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-juice">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('juice', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Snacks Section -->
+        <h2 class="text-2xl font-bold mb-4 text-primary">🍫 Snacks</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+            <div class="card food-card shadow-lg" data-item="nachos" data-price="8">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Nachos</h3>
+                            <p class="text-primary font-bold">$8</p>
+                        </div>
+                        <span class="text-4xl">🌮</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('nachos', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-nachos">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('nachos', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card food-card shadow-lg" data-item="hotdog" data-price="6">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Hot Dog</h3>
+                            <p class="text-primary font-bold">$6</p>
+                        </div>
+                        <span class="text-4xl">🌭</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('hotdog', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-hotdog">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('hotdog', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card food-card shadow-lg" data-item="candy" data-price="3">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Candy</h3>
+                            <p class="text-primary font-bold">$3</p>
+                        </div>
+                        <span class="text-4xl">🍬</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('candy', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-candy">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('candy', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+            <div class="card food-card shadow-lg" data-item="icecream" data-price="5">
+                <div class="card-body">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="card-title">Ice Cream</h3>
+                            <p class="text-primary font-bold">$5</p>
+                        </div>
+                        <span class="text-4xl">🍦</span>
+                    </div>
+                    <div class="flex justify-end items-center gap-2 mt-4">
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('icecream', -1)">−</button>
+                        <span class="text-xl font-bold w-8 text-center" id="qty-icecream">0</span>
+                        <button class="btn btn-circle btn-sm btn-primary" onclick="updateQty('icecream', 1)">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="card shadow-xl mt-8">
+            <div class="card-body">
+                <h2 class="card-title text-primary">Order Summary</h2>
+                <div class="divider"></div>
+                <div class="flex justify-between">
+                    <span>Tickets Total:</span>
+                    <span class="font-bold" id="tickets-total">$0</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>Cafeteria Total:</span>
+                    <span class="font-bold" id="cafeteria-total">$0</span>
+                </div>
+                <div class="divider"></div>
+                <div class="flex justify-between text-xl">
+                    <span class="font-bold">Grand Total:</span>
+                    <span class="font-bold text-primary" id="grand-total">$0</span>
+                </div>
+                <div class="flex gap-4 mt-6">
+                    <button class="btn btn-outline btn-primary flex-1 button-text-color" onclick="skipCafeteria()">
+                        Skip Cafeteria
+                    </button>
+                    <button class="btn btn-primary flex-1" onclick="proceedToPayment()">
+                        Proceed to Payment →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../lib/js/cafeteria.js"></script>
+</body>
+</html>

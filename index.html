@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel</title>
+    <link href="assets/css/daisyui.css" rel="stylesheet" type="text/css" />
+    <script src="lib/js/daisyui.js"></script>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="icon" href="assets/imgs/favicon.png" type="image/png">
+</head>
+
+<body class="min-h-screen bg-base-200">
+    <!-- Navbar -->
+    <nav class="navbar bg-base-100 shadow-lg">
+        <div class="flex-1">
+            <a href="index.html" class="btn btn-ghost text-xl text-primary logo-button">
+                <svg width="130" height="52" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect fill="#EC1D24" width="100%" height="100%"></rect>
+                    <path fill="#FEFEFE"
+                        d="M126.222 40.059v7.906H111.58V4h7.885v36.059h6.757zm-62.564-14.5c-.61.294-1.248.44-1.87.442v-14.14h.04c.622-.005 5.264.184 5.264 6.993 0 3.559-1.58 5.804-3.434 6.705zM40.55 34.24l2.183-18.799 2.265 18.799H40.55zm69.655-22.215V4.007H87.879l-3.675 26.779-3.63-26.78h-8.052l.901 7.15c-.928-1.832-4.224-7.15-11.48-7.15-.047-.002-8.06 0-8.06 0l-.031 39.032-5.868-39.031-10.545-.005-6.072 40.44.002-40.435H21.278L17.64 26.724 14.096 4.006H4v43.966h7.95V26.78l3.618 21.192h4.226l3.565-21.192v21.192h15.327l.928-6.762h6.17l.927 6.762 15.047.008h.01v-.008h.02V33.702l1.845-.27 3.817 14.55h7.784l-.002-.01h.022l-5.011-17.048c2.538-1.88 5.406-6.644 4.643-11.203v-.002C74.894 19.777 79.615 48 79.615 48l9.256-.027 6.327-39.85v39.85h15.007v-7.908h-7.124v-10.08h7.124v-8.03h-7.124v-9.931h7.124z">
+                    </path>
+                    <path fill="#EC1D24" d="M0 0h30v52H0z"></path>
+                    <path fill="#FEFEFE"
+                        d="M31.5 48V4H21.291l-3.64 22.735L14.102 4H4v44h8V26.792L15.577 48h4.229l3.568-21.208V48z">
+                    </path>
+                </svg>
+            </a>
+        </div>
+        <div class="flex-none">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="index.html" class="text-primary font-bold">Movies</a></li>
+                <li><a href="pages/cafeteria.html">Cafeteria</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero py-16 hero-gradient relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 left-10 text-6xl">⚡</div>
+            <div class="absolute top-20 right-20 text-5xl">🦸</div>
+            <div class="absolute bottom-10 left-1/4 text-4xl">🛡️</div>
+            <div class="absolute top-1/3 right-10 text-5xl">💥</div>
+        </div>
+        <div class="hero-content text-center relative z-10">
+            <div class="max-w-3xl">
+                <h1 class="text-6xl font-bold text-primary mb-4" style="text-shadow: 0 0 20px rgba(236, 29, 36, 0.5);">
+                    Now Showing</h1>
+                <div class="flex items-center justify-center gap-2 mb-4">
+                    <div class="h-1 w-16 bg-primary"></div>
+                    <span class="text-primary text-2xl">★</span>
+                    <div class="h-1 w-16 bg-primary"></div>
+                </div>
+                <p class="text-xl opacity-90 font-medium">"With great power comes great responsibility."</p>
+                <p class="text-sm opacity-70 mt-2">Experience the Marvel Cinematic Universe like never before</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movies Grid -->
+    <main class="container mx-auto px-4 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- Movie 1: Fantastic Four -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/1.jpg"
+                        alt="The Fantastic Four: First Steps" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">The Fantastic Four: First Steps</h2>
+                    <div class="badge badge-primary">July 25, 2025</div>
+                    <p class="text-sm opacity-70">Marvel's First Family is forced to balance their roles as heroes with
+                        the strength of their family bond.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Sci-Fi</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=fantastic-four&price=15&title=The Fantastic Four: First Steps"
+                            class="btn btn-primary">Book Now - $15</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 2: Captain America Brave New World -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/2.jpg"
+                        alt="Captain America: Brave New World" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Captain America: Brave New World</h2>
+                    <div class="badge badge-primary">February 14, 2025</div>
+                    <p class="text-sm opacity-70">Sam finds himself in the middle of an international incident after
+                        meeting the new U.S. President.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Thriller</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=captain-america&price=18&title=Captain America: Brave New World"
+                            class="btn btn-primary">Book Now - $18</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 3: Thunderbolts -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/3.jpg" alt="Thunderbolts*"
+                        class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Thunderbolts*</h2>
+                    <div class="badge badge-primary">May 2, 2025</div>
+                    <p class="text-sm opacity-70">Seven disillusioned castoffs must embark on a dangerous mission
+                        forcing them to confront their pasts.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Adventure</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=thunderbolts&price=18&title=Thunderbolts*"
+                            class="btn btn-primary">Book Now - $18</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 4: Deadpool & Wolverine -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/4.jpg"
+                        alt="Deadpool & Wolverine" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Deadpool & Wolverine</h2>
+                    <div class="badge badge-primary">July 26, 2024</div>
+                    <p class="text-sm opacity-70">Wolverine is recovering from his injuries when he crosses paths with
+                        the loudest, most dangerous, and most annoying mutant ever.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Comedy</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=deadpool-wolverine&price=20&title=Deadpool & Wolverine"
+                            class="btn btn-primary">Book Now - $20</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 5: The Marvels -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/5.jpg" alt="The Marvels"
+                        class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">The Marvels</h2>
+                    <div class="badge badge-primary">November 10, 2023</div>
+                    <p class="text-sm opacity-70">Carol Danvers, Monica Rambeau, and Kamala Khan must team up to save
+                        the universe when their powers become entangled.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Adventure</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=the-marvels&price=18&title=The Marvels"
+                            class="btn btn-primary">Book Now - $18</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 6: Guardians of the Galaxy Vol. 3 -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/6.jpg"
+                        alt="Guardians of the Galaxy Vol. 3" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Guardians of the Galaxy Vol. 3</h2>
+                    <div class="badge badge-primary">May 5, 2023</div>
+                    <p class="text-sm opacity-70">The Guardians embark on a mission to protect one of their own and must
+                        face their pasts to secure the future.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Adventure</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=gotg-vol-3&price=19&title=Guardians of the Galaxy Vol. 3"
+                            class="btn btn-primary">Book Now - $19</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 7: Ant-Man and the Wasp: Quantumania -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/7.jpg"
+                        alt="Ant-Man and the Wasp: Quantumania" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Ant-Man and the Wasp: Quantumania</h2>
+                    <div class="badge badge-primary">February 17, 2023</div>
+                    <p class="text-sm opacity-70">Scott Lang and Hope Van Dyne are dragged into the Quantum Realm and
+                        face Kang the Conqueror.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Adventure</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=quantumania&price=17&title=Ant-Man and the Wasp: Quantumania"
+                            class="btn btn-primary">Book Now - $17</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 8: Black Panther: Wakanda Forever -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/8.jpg"
+                        alt="Black Panther: Wakanda Forever" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Black Panther: Wakanda Forever</h2>
+                    <div class="badge badge-primary">November 11, 2022</div>
+                    <p class="text-sm opacity-70">Queen Ramonda, Shuri, and the Wakandans fight to protect their nation
+                        from world powers in the wake of King T'Challa's death.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Drama</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=wakanda-forever&price=18&title=Black Panther: Wakanda Forever"
+                            class="btn btn-primary">Book Now - $18</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 9: Thor: Love and Thunder -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/9.jpg"
+                        alt="Thor: Love and Thunder" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Thor: Love and Thunder</h2>
+                    <div class="badge badge-primary">July 8, 2022</div>
+                    <p class="text-sm opacity-70">Thor teams up with Valkyrie, Korg and Jane Foster to battle Gorr the
+                        God Butcher and save the gods.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Comedy</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=thor-love-thunder&price=18&title=Thor: Love and Thunder"
+                            class="btn btn-primary">Book Now - $18</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 10: Doctor Strange in the Multiverse of Madness -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/10.jpg"
+                        alt="Doctor Strange in the Multiverse of Madness" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Doctor Strange in the Multiverse of Madness</h2>
+                    <div class="badge badge-primary">May 6, 2022</div>
+                    <p class="text-sm opacity-70">Doctor Strange teams up with a mysterious teenage girl who can travel across multiverses to battle sinister forces.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Fantasy</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=doctor-strange-2&price=19&title=Doctor Strange in the Multiverse of Madness"
+                            class="btn btn-primary">Book Now - $19</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 11: Spider-Man: No Way Home -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/11.jpg"
+                        alt="Spider-Man: No Way Home" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Spider-Man: No Way Home</h2>
+                    <div class="badge badge-primary">December 17, 2021</div>
+                    <p class="text-sm opacity-70">Peter Parker seeks Doctor Strange's help when his identity is revealed, causing the multiverse to break open.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Adventure</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=spider-man-nwh&price=20&title=Spider-Man: No Way Home"
+                            class="btn btn-primary">Book Now - $20</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 12: Eternals -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/12.jpg"
+                        alt="Eternals" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Eternals</h2>
+                    <div class="badge badge-primary">November 5, 2021</div>
+                    <p class="text-sm opacity-70">An immortal alien race emerges from hiding after thousands of years to protect Earth from their evil counterparts, the Deviants.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Adventure</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=eternals&price=17&title=Eternals"
+                            class="btn btn-primary">Book Now - $17</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 13: Shang-Chi and the Legend of the Ten Rings -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/13.jpg"
+                        alt="Shang-Chi and the Legend of the Ten Rings" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Shang-Chi and the Legend of the Ten Rings</h2>
+                    <div class="badge badge-primary">September 3, 2021</div>
+                    <p class="text-sm opacity-70">Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the Ten Rings organization.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Adventure</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=shang-chi&price=18&title=Shang-Chi and the Legend of the Ten Rings"
+                            class="btn btn-primary">Book Now - $18</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 14: Black Widow -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/14.jpg"
+                        alt="Black Widow" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Black Widow</h2>
+                    <div class="badge badge-primary">July 9, 2021</div>
+                    <p class="text-sm opacity-70">Natasha Romanoff confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Action, Adventure</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=black-widow&price=17&title=Black Widow"
+                            class="btn btn-primary">Book Now - $17</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movie 15: Spider-Man: Across the Spider-Verse -->
+            <div class="card shadow-xl">
+                <figure class="px-4 pt-4">
+                    <img src="assets/imgs/15.jpg"
+                        alt="Spider-Man: Across the Spider-Verse" class="w-full rounded-xl">
+                </figure>
+                <div class="card-body">
+                    <h2 class="card-title text-primary">Spider-Man: Across the Spider-Verse</h2>
+                    <div class="badge badge-primary">June 2, 2023</div>
+                    <p class="text-sm opacity-70">Miles Morales catapults across the Multiverse, encountering a team of Spider-People charged with protecting its existence.</p>
+                    <div class="flex items-center gap-2 mt-2">
+                        <span class="text-red-400">⭐⭐⭐⭐⭐</span>
+                        <span class="text-sm opacity-70">Animation, Action</span>
+                    </div>
+                    <div class="card-actions justify-end mt-4">
+                        <a href="pages/seats.html?movie=spider-verse&price=20&title=Spider-Man: Across the Spider-Verse"
+                            class="btn btn-primary">Book Now - $20</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-10 text-base-content">
+        <div>
+            <svg width="130" height="52" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect fill="#EC1D24" width="100%" height="100%"></rect>
+                <path fill="#FEFEFE"
+                    d="M126.222 40.059v7.906H111.58V4h7.885v36.059h6.757zm-62.564-14.5c-.61.294-1.248.44-1.87.442v-14.14h.04c.622-.005 5.264.184 5.264 6.993 0 3.559-1.58 5.804-3.434 6.705zM40.55 34.24l2.183-18.799 2.265 18.799H40.55zm69.655-22.215V4.007H87.879l-3.675 26.779-3.63-26.78h-8.052l.901 7.15c-.928-1.832-4.224-7.15-11.48-7.15-.047-.002-8.06 0-8.06 0l-.031 39.032-5.868-39.031-10.545-.005-6.072 40.44.002-40.435H21.278L17.64 26.724 14.096 4.006H4v43.966h7.95V26.78l3.618 21.192h4.226l3.565-21.192v21.192h15.327l.928-6.762h6.17l.927 6.762 15.047.008h.01v-.008h.02V33.702l1.845-.27 3.817 14.55h7.784l-.002-.01h.022l-5.011-17.048c2.538-1.88 5.406-6.644 4.643-11.203v-.002C74.894 19.777 79.615 48 79.615 48l9.256-.027 6.327-39.85v39.85h15.007v-7.908h-7.124v-10.08h7.124v-8.03h-7.124v-9.931h7.124z">
+                </path>
+                <path fill="#EC1D24" d="M0 0h30v52H0z"></path>
+                <path fill="#FEFEFE"
+                    d="M31.5 48V4H21.291l-3.64 22.735L14.102 4H4v44h8V26.792L15.577 48h4.229l3.568-21.208V48z"></path>
+            </svg>
+            <p class="text-primary font-semibold text-lg mt-2">"Avengers Assemble!"</p>
+            <p class="text-sm opacity-70">Part of the journey is the end</p>
+        </div>
+    </footer>
+</body>
+
+</html>
