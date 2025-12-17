@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,11 +10,23 @@
     <link rel="stylesheet" href="../assets/css/main.css">
     <link rel="icon" href="../assets/imgs/favicon.png" type="image/png">
 </head>
+
 <body class="min-h-screen bg-base-200">
     <!-- Navbar -->
     <nav class="navbar bg-base-100 shadow-lg">
         <div class="flex-1">
-            <a href="../index.html" class="btn btn-ghost text-xl text-primary">Marvel Studios</a>
+            <a href="../index.html" class="btn btn-ghost text-xl text-primary logo-button">
+                <svg width="130" height="52" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect fill="#EC1D24" width="100%" height="100%"></rect>
+                    <path fill="#FEFEFE"
+                        d="M126.222 40.059v7.906H111.58V4h7.885v36.059h6.757zm-62.564-14.5c-.61.294-1.248.44-1.87.442v-14.14h.04c.622-.005 5.264.184 5.264 6.993 0 3.559-1.58 5.804-3.434 6.705zM40.55 34.24l2.183-18.799 2.265 18.799H40.55zm69.655-22.215V4.007H87.879l-3.675 26.779-3.63-26.78h-8.052l.901 7.15c-.928-1.832-4.224-7.15-11.48-7.15-.047-.002-8.06 0-8.06 0l-.031 39.032-5.868-39.031-10.545-.005-6.072 40.44.002-40.435H21.278L17.64 26.724 14.096 4.006H4v43.966h7.95V26.78l3.618 21.192h4.226l3.565-21.192v21.192h15.327l.928-6.762h6.17l.927 6.762 15.047.008h.01v-.008h.02V33.702l1.845-.27 3.817 14.55h7.784l-.002-.01h.022l-5.011-17.048c2.538-1.88 5.406-6.644 4.643-11.203v-.002C74.894 19.777 79.615 48 79.615 48l9.256-.027 6.327-39.85v39.85h15.007v-7.908h-7.124v-10.08h7.124v-8.03h-7.124v-9.931h7.124z">
+                    </path>
+                    <path fill="#EC1D24" d="M0 0h30v52H0z"></path>
+                    <path fill="#FEFEFE"
+                        d="M31.5 48V4H21.291l-3.64 22.735L14.102 4H4v44h8V26.792L15.577 48h4.229l3.568-21.208V48z">
+                    </path>
+                </svg>
+            </a>
         </div>
     </nav>
 
@@ -35,7 +48,7 @@
                 <div class="card-body">
                     <h2 class="card-title text-primary">📋 Order Summary</h2>
                     <div class="divider"></div>
-                    
+
                     <div class="space-y-2">
                         <div class="flex justify-between">
                             <span>Movie:</span>
@@ -54,7 +67,7 @@
                             <span id="summary-cafeteria">$0</span>
                         </div>
                     </div>
-                    
+
                     <div class="divider"></div>
                     <div class="flex justify-between text-2xl">
                         <span class="font-bold">Total:</span>
@@ -68,29 +81,31 @@
                 <div class="card-body">
                     <h2 class="card-title text-primary">💳 Select Payment Method</h2>
                     <div class="divider"></div>
-                    
+
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                         <!-- Visa -->
                         <div class="payment-option card cursor-pointer p-6 text-center" onclick="selectPayment('visa')">
                             <span class="text-5xl">💳</span>
                             <p class="font-bold mt-2">Visa</p>
                         </div>
-                        
+
                         <!-- InstaPay -->
-                        <div class="payment-option card cursor-pointer p-6 text-center" onclick="selectPayment('instapay')">
+                        <div class="payment-option card cursor-pointer p-6 text-center"
+                            onclick="selectPayment('instapay')">
                             <span class="text-5xl">📱</span>
                             <p class="font-bold mt-2">InstaPay</p>
                         </div>
-                        
+
                         <!-- Cash -->
                         <div class="payment-option card cursor-pointer p-6 text-center" onclick="selectPayment('cash')">
                             <span class="text-5xl">💵</span>
                             <p class="font-bold mt-2">Cash</p>
                         </div>
                     </div>
-                    
+
                     <div class="mt-6">
-                        <button class="btn btn-primary btn-lg w-full" id="confirm-btn" onclick="confirmPayment()" disabled>
+                        <button class="btn btn-primary btn-lg w-full" id="confirm-btn" onclick="confirmPayment()"
+                            disabled>
                             ✓ Confirm Payment
                         </button>
                     </div>
@@ -107,15 +122,15 @@
                 <h1 class="text-3xl font-bold text-primary mt-4">Payment Successful!</h1>
                 <p class="opacity-70">Thank you for your purchase</p>
             </div>
-            
+
             <!-- Ticket -->
             <div class="ticket rounded-xl p-8 mx-8">
                 <div class="text-center">
                     <p class="text-sm opacity-70">MARVEL CINEMA 2026</p>
                     <h2 class="text-2xl font-bold text-primary mt-2" id="ticket-movie">-</h2>
-                    
+
                     <div class="divider border-dashed"></div>
-                    
+
                     <div class="grid grid-cols-2 gap-4 text-left">
                         <div>
                             <p class="text-xs opacity-70">SEATS</p>
@@ -134,16 +149,16 @@
                             <p class="font-bold text-primary" id="ticket-total">-</p>
                         </div>
                     </div>
-                    
+
                     <div class="divider border-dashed"></div>
-                    
+
                     <div>
                         <p class="text-xs opacity-70">TICKET NUMBER</p>
                         <p class="text-3xl font-bold text-primary tracking-wider" id="ticket-number">-</p>
                     </div>
                 </div>
             </div>
-            
+
             <div class="text-center mt-8">
                 <a href="../index.html" class="btn btn-primary btn-lg">
                     🎬 Book Another Movie
@@ -154,4 +169,5 @@
 
     <script src="../lib/js/payment.js"></script>
 </body>
+
 </html>
